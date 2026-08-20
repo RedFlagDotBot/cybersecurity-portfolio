@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RedFlagDotBot — Cybersecurity Portfolio</title>
+  <meta name="description" content="RedFlagDotBot cybersecurity portfolio focused on security operations, vulnerability management, Active Directory security, web application security and offensive security labs.">
+  <style>
+    :root { --bg:#0b1020; --panel:#121a2e; --text:#e8edf7; --muted:#9fb0ca; --accent:#6ea8fe; --line:#23304a; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:1100px; margin:0 auto; padding:42px 22px; }
+    .hero { padding:36px; border:1px solid var(--line); background:linear-gradient(135deg, #111a33, #0d1426); border-radius:22px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.12em; font-size:.78rem; font-weight:700; }
+    h1 { font-size: clamp(2rem, 5vw, 4rem); line-height:1.05; margin:10px 0 16px; }
+    h2 { margin-top:44px; font-size:1.7rem; }
+    .lead { color:var(--muted); max-width:850px; font-size:1.1rem; }
+    .chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .chip { border:1px solid var(--line); background:#0f172b; padding:8px 12px; border-radius:999px; color:#dce7fb; font-size:.92rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:18px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:1.05rem; }
+    .card p { margin:0; color:var(--muted); }
+    .status { display:inline-block; margin-bottom:8px; color:#99f6c8; font-size:.85rem; }
+    footer { margin-top:56px; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:20px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Cybersecurity Portfolio</div>
+      <h1><a href="https://github.com/RedFlagDotBot" target="_blank" rel="noopener noreferrer">RedFlagDotBot</a></h1>
+      <p class="lead">Public-safe cybersecurity portfolio focused on security operations, vulnerability management, Active Directory security, web application security, source code review basics and offensive security labs.</p>
+      <div class="chips">
+        <span class="chip">Security Operations</span>
+        <span class="chip">Vulnerability Management</span>
+        <span class="chip">Active Directory</span>
+        <span class="chip">Web Security</span>
+        <span class="chip">Incident Response</span>
+        <span class="chip">Offensive Security Labs</span>
+      </div>
+    </section>
+
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="status">Existing writeup to connect</span>
+        <h3>HTB Archetype — Public-Safe Walkthrough</h3>
+        <p>SMB enumeration, MSSQL access, Windows privilege escalation path and defensive recommendations without publishing flags or real credentials.</p>
+      </article>
+      <article class="card">
+        <span class="status">To complete</span>
+        <h3>Vulnerability Assessment Lab</h3>
+        <p>Nmap, OpenVAS/Nessus, CVSS prioritization, risk analysis and remediation plan on a controlled lab.</p>
+      </article>
+      <article class="card">
+        <span class="status">To complete</span>
+        <h3>Web Application Security Audit</h3>
+        <p>OWASP Top 10, Burp Suite, authentication/session testing, evidence collection and realistic remediation guidance.</p>
+      </article>
+      <article class="card">
+        <span class="status">To complete</span>
+        <h3>Active Directory Security Lab</h3>
+        <p>AD enumeration, GPO, Kerberos/LDAP concepts, misconfiguration review and hardening recommendations.</p>
+      </article>
+      <article class="card">
+        <span class="status">To complete</span>
+        <h3>SOC / Incident Response Investigation</h3>
+        <p>Log review, timeline reconstruction, IoCs, containment actions and post-incident recommendations.</p>
+      </article>
+      <article class="card">
+        <span class="status">To complete</span>
+        <h3>Source Code Review Basics</h3>
+        <p>Manual review and basic static analysis on intentionally vulnerable code, with findings and secure coding fixes.</p>
+      </article>
+    </div>
+
+    <h2>Public-Safe Approach</h2>
+    <div class="card">
+      <p>This portfolio does not publish real client data, real credentials, challenge flags, private infrastructure details or unauthorized testing. All projects are based on personal labs, intentionally vulnerable environments, training platforms or fictional scenarios.</p>
+    </div>
+
+    <footer>
+      Maintained under the <a href="https://github.com/RedFlagDotBot" target="_blank" rel="noopener noreferrer">RedFlagDotBot</a> identity. Professional identity and resume can be provided during a recruitment process.
+    </footer>
+  </main>
+</body>
+</html>
