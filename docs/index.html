@@ -6,24 +6,60 @@
   <title>RedFlagDotBot — Cybersecurity Portfolio</title>
   <meta name="description" content="RedFlagDotBot cybersecurity portfolio focused on security operations, vulnerability management, Active Directory security, web application security and offensive security labs.">
   <style>
-    :root { --bg:#0b1020; --panel:#121a2e; --text:#e8edf7; --muted:#9fb0ca; --accent:#6ea8fe; --line:#23304a; }
+    :root {
+      --bg:#0b1020;
+      --panel:#121a2e;
+      --panel2:#0f172b;
+      --text:#e8edf7;
+      --muted:#a9b8d0;
+      --accent:#6ea8fe;
+      --accent2:#8ef6c1;
+      --line:#24324f;
+    }
     * { box-sizing: border-box; }
-    body { margin:0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    a { color:var(--accent); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    .wrap { max-width:1100px; margin:0 auto; padding:42px 22px; }
-    .hero { padding:36px; border:1px solid var(--line); background:linear-gradient(135deg, #111a33, #0d1426); border-radius:22px; }
-    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.12em; font-size:.78rem; font-weight:700; }
-    h1 { font-size: clamp(2rem, 5vw, 4rem); line-height:1.05; margin:10px 0 16px; }
-    h2 { margin-top:44px; font-size:1.7rem; }
-    .lead { color:var(--muted); max-width:850px; font-size:1.1rem; }
-    .chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
-    .chip { border:1px solid var(--line); background:#0f172b; padding:8px 12px; border-radius:999px; color:#dce7fb; font-size:.92rem; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:18px; }
-    .card { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:20px; }
-    .card h3 { margin:0 0 8px; font-size:1.05rem; }
+    body {
+      margin:0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, #111a33, #0b1020 42%, #070b16 100%);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a { color:inherit; text-decoration:none; }
+    a:hover { color:var(--accent); }
+    .wrap { max-width:1120px; margin:0 auto; padding:42px 22px; }
+    .hero {
+      padding:38px;
+      border:1px solid var(--line);
+      background:linear-gradient(135deg, #121d37, #0d1426);
+      border-radius:24px;
+      box-shadow:0 18px 50px rgba(0,0,0,.25);
+    }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.14em; font-size:.78rem; font-weight:800; }
+    h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height:1.05; margin:10px 0 16px; color:var(--accent); }
+    h2 { margin:44px 0 14px; font-size:1.75rem; }
+    h3 { margin:0 0 8px; font-size:1.1rem; }
+    .lead { color:#c3d3ec; max-width:900px; font-size:1.1rem; }
+    .chips { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+    .chip { border:1px solid var(--line); background:#0f172b; padding:8px 13px; border-radius:999px; color:#e2ebfb; font-size:.92rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(265px, 1fr)); gap:18px; margin-top:18px; }
+    .card {
+      display:block;
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:22px;
+      min-height:185px;
+      transition:transform .15s ease, border-color .15s ease, background .15s ease;
+    }
+    a.card:hover { transform:translateY(-2px); border-color:var(--accent); background:#151f36; text-decoration:none; }
     .card p { margin:0; color:var(--muted); }
-    .status { display:inline-block; margin-bottom:8px; color:#99f6c8; font-size:.85rem; }
+    .status { display:inline-block; margin-bottom:10px; color:var(--accent2); font-size:.83rem; font-weight:700; }
+    .status.planned { color:#b8c7df; }
+    .note { color:var(--muted); margin-top:0; max-width:860px; }
+    .featured { border-color:#2f8cff; background:linear-gradient(135deg, #13213e, #10192e); }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .button { border:1px solid var(--line); background:var(--panel2); padding:9px 13px; border-radius:10px; color:#e7efff; font-weight:700; font-size:.92rem; }
+    .button.primary { border-color:#2f8cff; background:#18325e; }
     footer { margin-top:56px; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:20px; }
   </style>
 </head>
@@ -41,40 +77,60 @@
         <span class="chip">Incident Response</span>
         <span class="chip">Offensive Security Labs</span>
       </div>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio" target="_blank" rel="noopener noreferrer">GitHub portfolio</a>
+        <a class="button" href="https://github.com/RedFlagDotBot" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+      </div>
     </section>
 
-    <h2>Projects</h2>
+    <h2>Featured Work</h2>
+    <p class="note">The portfolio is being built progressively. Completed or already documented work is shown first. Upcoming labs are kept separate to avoid mixing finished evidence with the roadmap.</p>
     <div class="grid">
-      <article class="card">
-        <span class="status">Existing writeup to connect</span>
+      <a class="card featured" href="https://github.com/RedFlagDotBot/htb-archetype-walkthrough" target="_blank" rel="noopener noreferrer">
+        <span class="status">Published lab</span>
         <h3>HTB Archetype — Public-Safe Walkthrough</h3>
         <p>SMB enumeration, MSSQL access, Windows privilege escalation path and defensive recommendations without publishing flags or real credentials.</p>
-      </article>
-      <article class="card">
-        <span class="status">To complete</span>
+      </a>
+      <a class="card" href="https://github.com/RedFlagDotBot/wsl-start-in-home" target="_blank" rel="noopener noreferrer">
+        <span class="status">Published utility</span>
+        <h3>WSL Start in Home</h3>
+        <p>Small Windows/Linux productivity project documenting how to start WSL directly in the Linux home directory from PowerShell.</p>
+      </a>
+    </div>
+
+    <h2>Lab Roadmap</h2>
+    <p class="note">These labs are structured in the repository and will be completed with screenshots, commands, outputs, analysis and remediation guidance.</p>
+    <div class="grid">
+      <a class="card" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio/tree/main/projects/01-vulnerability-assessment" target="_blank" rel="noopener noreferrer">
+        <span class="status planned">In progress</span>
         <h3>Vulnerability Assessment Lab</h3>
         <p>Nmap, OpenVAS/Nessus, CVSS prioritization, risk analysis and remediation plan on a controlled lab.</p>
-      </article>
-      <article class="card">
-        <span class="status">To complete</span>
+      </a>
+      <a class="card" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio/tree/main/projects/02-web-application-security-audit" target="_blank" rel="noopener noreferrer">
+        <span class="status planned">Planned lab</span>
         <h3>Web Application Security Audit</h3>
         <p>OWASP Top 10, Burp Suite, authentication/session testing, evidence collection and realistic remediation guidance.</p>
-      </article>
-      <article class="card">
-        <span class="status">To complete</span>
+      </a>
+      <a class="card" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio/tree/main/projects/03-active-directory-security-lab" target="_blank" rel="noopener noreferrer">
+        <span class="status planned">Planned lab</span>
         <h3>Active Directory Security Lab</h3>
         <p>AD enumeration, GPO, Kerberos/LDAP concepts, misconfiguration review and hardening recommendations.</p>
-      </article>
-      <article class="card">
-        <span class="status">To complete</span>
+      </a>
+      <a class="card" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio/tree/main/projects/04-soc-incident-response" target="_blank" rel="noopener noreferrer">
+        <span class="status planned">Planned lab</span>
         <h3>SOC / Incident Response Investigation</h3>
         <p>Log review, timeline reconstruction, IoCs, containment actions and post-incident recommendations.</p>
-      </article>
-      <article class="card">
-        <span class="status">To complete</span>
+      </a>
+      <a class="card" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio/tree/main/projects/05-network-security-hardening" target="_blank" rel="noopener noreferrer">
+        <span class="status planned">Planned lab</span>
+        <h3>Network Security Hardening</h3>
+        <p>Segmentation, firewall rules, exposed services, attack surface reduction and practical hardening notes.</p>
+      </a>
+      <a class="card" href="https://github.com/RedFlagDotBot/cybersecurity-portfolio/tree/main/projects/06-source-code-review-basics" target="_blank" rel="noopener noreferrer">
+        <span class="status planned">Planned lab</span>
         <h3>Source Code Review Basics</h3>
         <p>Manual review and basic static analysis on intentionally vulnerable code, with findings and secure coding fixes.</p>
-      </article>
+      </a>
     </div>
 
     <h2>Public-Safe Approach</h2>
@@ -83,7 +139,7 @@
     </div>
 
     <footer>
-      Maintained under the <a href="https://github.com/RedFlagDotBot" target="_blank" rel="noopener noreferrer">RedFlagDotBot</a> identity. Professional identity and resume can be provided during a recruitment process.
+      Technical work published under the <a href="https://github.com/RedFlagDotBot" target="_blank" rel="noopener noreferrer">RedFlagDotBot</a> identity. All public material is sanitized and designed to be safe to share.
     </footer>
   </main>
 </body>
